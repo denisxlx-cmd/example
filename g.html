@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ретро Лендинг 90-х</title>
+    <style>
+        body {
+            background: linear-gradient(45deg, #ff00ff, #00ffff, #ffff00, #ff0000);
+            background-size: 400% 400%;
+            animation: gradientShift 10s ease infinite;
+            font-family: 'Courier New', monospace;
+            color: #000;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: rgba(255,255,255,0.8);
+            border: 5px ridge #000;
+            box-shadow: inset 0 0 10px #fff;
+        }
+        h1 {
+            font-size: 3em;
+            text-shadow: 3px 3px 0 #fff, -1px -1px 0 #000;
+            margin: 0;
+            color: #ff1493;
+            font-weight: bold;
+        }
+        p {
+            font-size: 1.2em;
+            line-height: 1.6;
+            margin: 20px 0;
+        }
+        .blink {
+            animation: blink 1s infinite;
+        }
+        @keyframes blink {
+            0%, 50% { opacity: 1; }
+            51%, 100% { opacity: 0; }
+        }
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background: #00ff00;
+            border: 3px outset #000;
+            color: #000;
+            font-size: 1.5em;
+            font-weight: bold;
+            text-decoration: none;
+            margin: 20px;
+            cursor: pointer;
+            transition: border 0.2s;
+        }
+        .btn:active {
+            border: 3px inset #000;
+        }
+        .features {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .feature {
+            background: #fff;
+            border: 2px solid #000;
+            padding: 20px;
+            margin: 10px;
+            width: 200px;
+            box-shadow: 5px 5px 0 #000;
+        }
+        footer {
+            margin-top: 50px;
+            font-size: 0.9em;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="blink">ДОБРО ПОЖАЛОВАТЬ В 90-Е!</h1>
+        <p>Этот супер-ретро лендинг перенесет вас в эпоху настоящего интернета. Яркие цвета, мигающий текст и кнопки под мышь!</p>
+        <a href="#" class="btn">НАЖМИ ЗДЕСЬ!</a>
+        <a href="#" class="btn">И СЮДА!</a>
+        
+        <h2>Крутые фичи:</h2>
+        <div class="features">
+            <div class="feature">
+                <h3>🚀 Быстро!</h3>
+                <p>Загружается мгновенно даже на модеме 56k.</p>
+            </div>
+            <div class="feature">
+                <h3>⭐ Ярко!</h3>
+                <p>Неоновые цвета слепят глаза!</p>
+            </div>
+            <div class="feature">
+                <h3>💾 Ретро!</h3>
+                <p>Шрифт Courier и ridge-бордюры.</p>
+            </div>
+        </div>
+        
+        <p>Сохраните эту страницу и покажите друзьям! Подписывайтесь на наш Geocities-канал.</p>
+        <footer>&copy; 2026 РетроВеб. Все права защищены. | Счетчик посещений: 0042</footer>
+    </div>
+</body>
+</html>
